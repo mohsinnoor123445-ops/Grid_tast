@@ -1,0 +1,58 @@
+/* Reset: sab elements ka margin/padding zero aur box control me rakhta hai */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body: background white aur sab content center me show hota hai */
+body {
+  background: #fff;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Grid container: 12 columns ka layout jisme boxes grid form me set hote hain */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  grid-auto-flow: dense;
+}
+
+/* Grid items: pink color boxes, text center me aur thoda round corner */
+.item {
+  background: #f86ca6;
+  color: #fff;
+  text-align: center;
+  padding: 30px 0;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 18px;
+  transition: all 0.25s ease;
+}
+
+/* Hover: mouse aane par box thoda zoom aur color change hota hai */
+.item:hover {
+  transform: scale(1.05);
+  background: #ff5c8d;
+}
+
+/* Span classes: batati hain box kitne columns me spread karega */
+.span-2 {
+  grid-column: span 2;
+}
+.span-3 {
+  grid-column: span 3;
+}
+.span-4 {
+  grid-column: span 4;
+}
+.span-6 {
+  grid-column: span 6;
+}
